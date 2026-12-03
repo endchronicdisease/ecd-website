@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import rawBody from '../../raw/insights-upf-school-meals-proposals.body.html?raw';
+import style from '../../raw/news.style.css?raw';
+const SITE = 'https://www.endchronicdisease.org';
+const ld = { '@context': 'https://schema.org', '@type': 'Article',
+  headline: 'Making the healthy choice the easy choice: two important steps for America\u2019s food policy',
+  description: 'HHS and USDA have proposed a federal definition of ultra-processed foods and updated nutrition standards for school meals. What the two proposals would do, and why they matter for prevention.',
+  datePublished: '2026-12-03', dateModified: '2026-12-03',
+  author: { '@type': 'Organization', name: 'End Chronic Disease', url: SITE + '/' },
+  publisher: { '@type': 'Organization', name: 'End Chronic Disease', url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/assets/logo-full-green.png' } },
+  mainEntityOfPage: SITE + '/insights/upf-definition-school-meal-standards/',
+  image: SITE + '/assets/photos/news/explainer-upf-school-meals-trays.webp',
+  about: ['ultra-processed foods', 'school meals', 'nutrition standards', 'food policy'] };
+const body = '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>\n' + rawBody;
+---
+<Base title='Making the healthy choice the easy choice: two important steps for America’s food policy | End Chronic Disease' shareTitle='Making the healthy choice the easy choice: two important steps for America’s food policy' description='HHS and USDA have proposed a federal definition of ultra-processed foods and updated nutrition standards for school meals. What the two proposals would do, and why they matter for prevention.' css={[style]}>
+  <Fragment set:html={body} />
+</Base>

@@ -1,6 +1,10 @@
 // Insights written by End Chronic Disease: research explainers (kind: Explainer) and spotlights (default). Newest first.
 // To add one: create the page under src/pages/insights/, its body under src/raw/, then add an entry here.
 export const INSIGHTS = [
+  { title: 'Making the healthy choice the easy choice: two important steps for America\u2019s food policy',
+    url: '/insights/upf-definition-school-meal-standards/', image: '/assets/photos/news/explainer-upf-school-meals-trays.webp',
+    date: '2026-12-03', month: 'Dec 2026', topics: ['Nutrition', 'School food', 'Policy'],
+    blurb: 'HHS and USDA have proposed a federal definition of ultra-processed foods and updated nutrition standards for school meals. What the two proposals would do, and why they matter for prevention.' },
   { title: 'Paraquat and chronic disease: turning discussion into action',
     url: '/insights/epa-paraquat-roundtable/', image: '/assets/photos/news/explainer-epa-paraquat-sprayer.webp',
     date: '2026-12-03', month: 'Dec 2026', topics: ['Environmental exposures', 'Neurodegenerative disease', 'Policy'],
