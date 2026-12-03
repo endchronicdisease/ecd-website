@@ -21,22 +21,18 @@ a{color:#6FA4E2}a:hover{color:#4d87c9}
 .dv-card{max-width:100%;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.06);overflow:hidden}
 .dv-opt:target .dv-oid{background:#2a78d6;color:#fff}
 .dv-next{margin:22px 0 0;font:12px/1.5 system-ui,sans-serif;color:rgba(0,0,0,.5)}
-@keyframes ecdSlide0{0%{opacity:1}12.5%{opacity:1}14.583%{opacity:0}95.833%{opacity:0}97.917%{opacity:1}100%{opacity:1}}
-@keyframes ecdSlide1{0%{opacity:0}10.417%{opacity:0}12.5%{opacity:1}25%{opacity:1}27.083%{opacity:0}100%{opacity:0}}
-@keyframes ecdSlide2{0%{opacity:0}22.917%{opacity:0}25%{opacity:1}37.5%{opacity:1}39.583%{opacity:0}100%{opacity:0}}
-@keyframes ecdSlide3{0%{opacity:0}35.417%{opacity:0}37.5%{opacity:1}50%{opacity:1}52.083%{opacity:0}100%{opacity:0}}
-@keyframes ecdSlide4{0%{opacity:0}47.917%{opacity:0}50%{opacity:1}62.5%{opacity:1}64.583%{opacity:0}100%{opacity:0}}
-@keyframes ecdSlide5{0%{opacity:0}60.417%{opacity:0}62.5%{opacity:1}75%{opacity:1}77.083%{opacity:0}100%{opacity:0}}
-@keyframes ecdSlide6{0%{opacity:0}72.917%{opacity:0}75%{opacity:1}87.5%{opacity:1}89.583%{opacity:0}100%{opacity:0}}
-@keyframes ecdSlide7{0%{opacity:0}85.417%{opacity:0}87.5%{opacity:1}97.917%{opacity:1}100%{opacity:0}}
-@keyframes ecdDot0{0%{background:#ffffff}12.5%{background:#ffffff}12.501%{background:#6FA4E2}100%{background:#6FA4E2}}
-@keyframes ecdDot1{0%{background:#6FA4E2}12.5%{background:#6FA4E2}12.501%{background:#ffffff}25%{background:#ffffff}25.001%{background:#6FA4E2}100%{background:#6FA4E2}}
-@keyframes ecdDot2{0%{background:#6FA4E2}25%{background:#6FA4E2}25.001%{background:#ffffff}37.5%{background:#ffffff}37.501%{background:#6FA4E2}100%{background:#6FA4E2}}
-@keyframes ecdDot3{0%{background:#6FA4E2}37.5%{background:#6FA4E2}37.501%{background:#ffffff}50%{background:#ffffff}50.001%{background:#6FA4E2}100%{background:#6FA4E2}}
-@keyframes ecdDot4{0%{background:#6FA4E2}50%{background:#6FA4E2}50.001%{background:#ffffff}62.5%{background:#ffffff}62.501%{background:#6FA4E2}100%{background:#6FA4E2}}
-@keyframes ecdDot5{0%{background:#6FA4E2}62.5%{background:#6FA4E2}62.501%{background:#ffffff}75%{background:#ffffff}75.001%{background:#6FA4E2}100%{background:#6FA4E2}}
-@keyframes ecdDot6{0%{background:#6FA4E2}75%{background:#6FA4E2}75.001%{background:#ffffff}87.5%{background:#ffffff}87.501%{background:#6FA4E2}100%{background:#6FA4E2}}
-@keyframes ecdDot7{0%{background:#6FA4E2}87.5%{background:#6FA4E2}87.501%{background:#ffffff}100%{background:#ffffff}}
+@keyframes ecdSlide0{0%{opacity:1}16.667%{opacity:1}19.444%{opacity:0}94.444%{opacity:0}97.222%{opacity:1}100%{opacity:1}}
+@keyframes ecdSlide1{0%{opacity:0}13.889%{opacity:0}16.667%{opacity:1}33.333%{opacity:1}36.111%{opacity:0}100%{opacity:0}}
+@keyframes ecdSlide2{0%{opacity:0}30.556%{opacity:0}33.333%{opacity:1}50%{opacity:1}52.778%{opacity:0}100%{opacity:0}}
+@keyframes ecdSlide3{0%{opacity:0}47.222%{opacity:0}50%{opacity:1}66.667%{opacity:1}69.444%{opacity:0}100%{opacity:0}}
+@keyframes ecdSlide4{0%{opacity:0}63.889%{opacity:0}66.667%{opacity:1}83.333%{opacity:1}86.111%{opacity:0}100%{opacity:0}}
+@keyframes ecdSlide5{0%{opacity:0}80.556%{opacity:0}83.333%{opacity:1}97.222%{opacity:1}100%{opacity:0}}
+@keyframes ecdDot0{0%{background:#ffffff}16.667%{background:#ffffff}16.668%{background:#6FA4E2}100%{background:#6FA4E2}}
+@keyframes ecdDot1{0%{background:#6FA4E2}16.667%{background:#6FA4E2}16.668%{background:#ffffff}33.333%{background:#ffffff}33.334%{background:#6FA4E2}100%{background:#6FA4E2}}
+@keyframes ecdDot2{0%{background:#6FA4E2}33.333%{background:#6FA4E2}33.334%{background:#ffffff}50%{background:#ffffff}50.001%{background:#6FA4E2}100%{background:#6FA4E2}}
+@keyframes ecdDot3{0%{background:#6FA4E2}50%{background:#6FA4E2}50.001%{background:#ffffff}66.667%{background:#ffffff}66.668%{background:#6FA4E2}100%{background:#6FA4E2}}
+@keyframes ecdDot4{0%{background:#6FA4E2}66.667%{background:#6FA4E2}66.668%{background:#ffffff}83.333%{background:#ffffff}83.334%{background:#6FA4E2}100%{background:#6FA4E2}}
+@keyframes ecdDot5{0%{background:#6FA4E2}83.333%{background:#6FA4E2}83.334%{background:#ffffff}100%{background:#ffffff}}
 @keyframes ecdTicker{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 
 #ecdSearchOverlay{position:fixed;inset:0;z-index:200;display:none;background:rgba(250,249,247,.97)}
