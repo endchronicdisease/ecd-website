@@ -2,7 +2,7 @@
 // To add one: create the page under src/pages/insights/, its body under src/raw/, then add an entry here.
 export const INSIGHTS = [
   { title: 'Americans are trying to eat healthier. The data tells a more complicated story.',
-    kind: 'Explainer', url: '/insights/food-and-health-survey-2026/', image: '/assets/photos/news/explainer-food-health-survey-2026.webp',
+    kind: 'Explainer', url: '/insights/food-and-health-survey-2026/', image: '/assets/photos/news/explainer-food-health-survey-kitchen.webp',
     date: '2026-10-21', month: 'Oct 2026', topics: ['Nutrition', 'Access to care', 'Policy'],
     blurb: 'For the first time in 21 years of a national food survey, convenience outranked healthfulness as a reason Americans choose food.' },
   { title: 'Calories in, calories out? What a new ultra-processed food study found.',

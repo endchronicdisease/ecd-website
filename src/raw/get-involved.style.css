@@ -27,3 +27,13 @@ a:hover{color:#3a5f8f}
 .ecd-sr-none{margin:0;font:400 19px/1.7 'Chronicle Display','Newsreader',Georgia,serif;color:#757575}
 .ecd-sr-ex{display:block;margin:6px 0 0;font:400 16.5px/1.62 'Chronicle Display','Newsreader',Georgia,serif;color:#757575}
 #ecdSearchBtn:focus-visible,#ecdSearchClose:focus-visible,#ecdSearchInput:focus-visible{outline:2px solid #3A5F8F;outline-offset:3px}
+.ecd-gi-band{position:relative;overflow:hidden;background:#6FA4E2}
+.ecd-gi-tex{position:absolute;inset:0;background:url(/assets/impasto-white.webp) 58% 50%/cover no-repeat;opacity:.2;mix-blend-mode:screen;pointer-events:none}
+.ecd-gi-in{position:relative;box-sizing:border-box;max-width:1352px;margin:0 auto;padding:64px 80px 62px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:80px;align-items:center}
+.ecd-gi-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;margin:14px 0 0}
+.ecd-gi-row button{min-width:168px}
+.ecd-gi-ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:64px;row-gap:56px;align-items:start}
+.ecd-gi-way{padding:30px 0 0;border-top:1px solid #DBD6CE}
+@media (max-width:1180px){.ecd-gi-in{padding:54px 40px 52px;gap:48px}}
+@media (max-width:900px){.ecd-gi-in{grid-template-columns:minmax(0,1fr);gap:30px;padding:44px 20px 46px}.ecd-gi-ways{column-gap:32px}}
+@media (max-width:640px){.ecd-gi-row{grid-template-columns:minmax(0,1fr)}.ecd-gi-ways{grid-template-columns:minmax(0,1fr);row-gap:40px}}

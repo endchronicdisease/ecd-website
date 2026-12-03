@@ -18,20 +18,27 @@ a:hover{color:#3a5f8f}
 .dv-card{max-width:100%;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.06);overflow:hidden}
 .dv-opt:target .dv-oid{background:#2a78d6;color:#fff}
 
-.ecd-hero2{display:grid;grid-template-columns:40% minmax(0,1fr);gap:0;align-items:stretch;margin:0;min-height:620px}
-.ecd-hero2-copy{min-width:0;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box;padding:52px 32px 68px 0;box-sizing:border-box;padding-left:80px}
-/* tall biology field spanning the full height of the left composition.
-   no mask, no gradient, no overlay - natural opacity and contrast throughout. */
-.ecd-hero2-bio{align-self:stretch;margin:0;
-  background-image:url('/assets/photos/opt/paint-palette-bright.webp');
-  background-size:cover;background-position:38% 48%;pointer-events:none;
-  /* bleed to the viewport's right edge: the section is 1352px centred, so the gap is half the remainder */
-  margin-right:min(0px,calc((1352px - var(--ecd-vw,100vw)) / 2))}
-/* each pillar reads as one unit: name with its descriptor close beneath */
-.ecd-stack{margin:44px 0 0;display:flex;flex-direction:column;gap:26px}
-.ecd-unit{min-width:0;max-width:600px}
-.ecd-pname{font:italic 400 37px/1.02 'Chronicle Display','Newsreader',Georgia,serif;letter-spacing:-.008em}
-.ecd-pline{margin:5px 0 0;font:400 18px/1.55 'Chronicle Display','Newsreader',Georgia,serif;color:#757575;text-wrap:pretty}
+/* Our Work opening: headline and introduction side by side, the three pillars across, then a
+   photographic strip that closes the section. Narrow screens stack everything above the strip. */
+.ecd-ow{box-sizing:border-box;padding:70px 80px 62px}
+.ecd-ow-top p{max-width:none!important}
+.ecd-stack{margin:58px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px}
+.ecd-unit{min-width:0}
+.ecd-unit-rule{height:1px;margin:0 0 20px}
+.ecd-pname{font:italic 400 44px/1.02 'Chronicle Display','Newsreader',Georgia,serif;letter-spacing:-.008em}
+.ecd-pline{margin:9px 0 0;font:400 18px/1.55 'Chronicle Display','Newsreader',Georgia,serif;color:#757575;text-wrap:pretty}
+/* the strip bleeds to both viewport edges: the section is 1352px centred, so the gap is half the remainder */
+.ecd-ow-strip{margin:0 min(0px,calc((1352px - var(--ecd-vw,100vw)) / 2))}
+.ecd-ow-strip img{display:block;width:100%;aspect-ratio:9/1;max-height:240px;object-fit:cover;object-position:50% 50%}
+@media (max-width:1180px){.ecd-ow{padding:56px 40px 52px}.ecd-stack{gap:32px;margin-top:48px}.ecd-pname{font-size:38px}}
+@media (max-width:760px){
+  .ecd-ow{padding:40px 24px 40px}
+  .ecd-stack{grid-template-columns:minmax(0,1fr);gap:26px;margin-top:40px}
+  .ecd-unit-rule{width:58%;margin-bottom:16px}
+  .ecd-pname{font-size:37px}
+  .ecd-pline{margin-top:5px}
+}
+@media (max-width:700px){.ecd-ow-strip img{aspect-ratio:4/1}}
 
 #ecdSearchOverlay{position:fixed;inset:0;z-index:200;display:none;background:rgba(250,249,247,.97)}
 #ecdSearchOverlay.open{display:block}

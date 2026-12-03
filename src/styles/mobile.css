@@ -6,14 +6,19 @@
 /* Viewport units ignore zoom, so anything sized or bled with 100vw must use this instead. */
 :root{--ecd-vw:100vw}
 @media (min-width:901px){:root{--ecd-vw:calc(100vw / .85)}}
+/* Home carousel on desktop: taller frame so 3:2 photographs lose less top and bottom; never taller than the window. */
+@media (min-width:901px){#ecdMontage,#ecdAboutHero{height:clamp(540px,calc((100vh - 100px) / .85),max(740px,calc(var(--ecd-vw) * .44)))!important;min-height:0!important}}
+/* Home and About open on the same photograph height and the same text panel, so the panel does not
+   move or resize when a visitor clicks between the two pages. */
+@media (min-width:901px){.ecd-hero-box{min-height:255px;display:flex;flex-direction:column;justify-content:space-between}}
 /* The page ground is white so the white sections read edge to edge at any window width;
    the sections themselves keep their 1352px axis. */
 body{background:#ffffff!important}
 /* Home: the painted mission-quote band bleeds edge to edge (selected as a body child: once home.js sets the
    background the style attribute is re-serialised with spaces, so [style*=...] would stop matching); its content keeps the 1352px axis (80px gutters, 40px in the compact tier). */
-:is(body, main) > [data-bg$="paint-greenblue.webp"]{max-width:none!important;padding-left:max(80px,calc(50% - 596px))!important;padding-right:max(80px,calc(50% - 596px))!important}
-@media (max-width:1180px){:is(body, main) > [data-bg$="paint-greenblue.webp"]{padding-left:max(40px,calc(50% - 636px))!important;padding-right:max(40px,calc(50% - 636px))!important}}
-@media (max-width:600px){:is(body, main) > [data-bg$="paint-greenblue.webp"]{padding-left:20px!important;padding-right:20px!important}}
+:is(body, main) > [data-bg$="sky-sun-clouds-w.webp"]{max-width:none!important;padding-left:max(80px,calc(50% - 596px))!important;padding-right:max(80px,calc(50% - 596px))!important}
+@media (max-width:1180px){:is(body, main) > [data-bg$="sky-sun-clouds-w.webp"]{padding-left:max(40px,calc(50% - 636px))!important;padding-right:max(40px,calc(50% - 636px))!important}}
+@media (max-width:600px){:is(body, main) > [data-bg$="sky-sun-clouds-w.webp"]{padding-left:20px!important;padding-right:20px!important}}
 
 /* Home link exists only in the hamburger menu */
 .ecd-nav-home{display:none}
@@ -124,7 +129,6 @@ body{background:#ffffff!important}
   /* Content axis: 80px gutters become 40px */
   [style*="px 80px"],[style*=":0 80px"]{padding-left:40px!important;padding-right:40px!important}
   [style*="padding-left:80px"]{padding-left:40px!important}
-  .ecd-hero2-copy{padding-left:40px!important}
 
   /* Home: the three stat circles are fixed at 266px; let them shrink with their grid cells */
   [style*="repeat(3,1fr);gap:56px"] [style*="width:266px;height:266px"]{width:min(266px,100%)!important;height:auto!important;aspect-ratio:1}
@@ -134,7 +138,6 @@ body{background:#ffffff!important}
   /* News: three cards per row */
   [style*="minmax(330px,1fr)"]{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:44px 28px!important}
   /* Our Work hero: a little more room for the pillar lines */
-  .ecd-hero2{grid-template-columns:44% minmax(0,1fr)!important}
   .ecd-pline{font-size:16.5px!important}
   /* Get Involved green band: text column gets its share */
   [style*="minmax(0,352px) minmax(0,1fr) auto"]{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) auto!important;gap:40px!important}
@@ -203,10 +206,6 @@ body{background:#ffffff!important}
   [style*="left:6.5%;bottom:12%"]{left:24px!important;right:24px!important;bottom:40px!important;width:auto!important;max-width:none!important}
   [style*="radial-gradient(32% 30% at 15% 74%"]{background:linear-gradient(180deg,rgba(18,22,28,0) 0%,rgba(18,22,28,.06) 38%,rgba(18,22,28,.42) 62%,rgba(18,22,28,.72) 100%)!important}
 
-  /* Our Work hero: copy above the palette photograph */
-  .ecd-hero2{grid-template-columns:minmax(0,1fr)!important;min-height:0!important}
-  .ecd-hero2-copy{padding:40px 24px 44px!important}
-  .ecd-hero2-bio{min-height:340px}
 
   /* About: younger-adults chart title sits above the chart instead of overlapping it */
   [style*="margin:64px 0 -72px"]{margin:40px 0 8px!important;padding-right:0!important}
@@ -237,6 +236,12 @@ body{background:#ffffff!important}
 
   /* Homepage hero */
   #ecdMontage{height:min(78vh,640px)!important;min-height:540px}
+  /* Phone and tablet use the 3:4 crops in opt/m; keep faces in the upper part of the frame. */
+  #ecdMontage img[src*="kitchen-couple-salad-w"]{object-position:50% 4%!important}
+  #ecdMontage img[src*="basketball-rooftop-w"]{object-position:50% 4%!important}
+  #ecdMontage img[src*="karate-girls-field-w"]{object-position:50% 4%!important}
+  #ecdMontage img[src*="garden-straw-hats-w"]{object-position:50% 4%!important}
+  #ecdMontage img[src*="farmers-market-beans-w"]{object-position:50% 4%!important}
   #ecdMontage > [style*="width:658px"]{left:20px!important;right:auto!important;width:min(658px,calc(100% - 40px))!important;bottom:72px!important;padding:22px 22px!important}
   #ecdMontage > [style*="width:658px"] h1{font-size:30px!important}
   #ecdMontage > [style*="width:658px"] p{font-size:16px!important;margin-top:16px!important}
@@ -266,12 +271,9 @@ body{background:#ffffff!important}
   [style*="px 80px"],[style*=":0 80px"]{padding-left:20px!important;padding-right:20px!important}
   [style*="column-gap:"],[style*="gap:"]:not(.ecd-nav-links){column-gap:24px!important}
 
-  /* Get Involved: the scooter photograph shows beneath the blue panel */
-  [style*="minmax(400px,46fr)"] > div:last-child{min-height:380px}
   /* "Ways" grids: every stacked block gets its own divider line */
-  [style*="row-gap:44px;margin:36px 0 0"] > div,[style*="column-gap:40px;row-gap:72px"] > div{padding-top:30px!important;border-top:1px solid #DBD6CE!important}
+  [style*="row-gap:44px;margin:36px 0 0"] > div{padding-top:30px!important;border-top:1px solid #DBD6CE!important}
   [style*="row-gap:44px;margin:36px 0 0"]{row-gap:36px!important}
-  [style*="column-gap:40px;row-gap:72px"]{row-gap:44px!important}
 }
 
 /* Single-column footer: contact box, Explore, Connect, then brand */
@@ -342,10 +344,10 @@ body{background:#ffffff!important}
 @media (max-width:600px){
   /* About hero: the text panel spans the content width like the home hero (it was a narrow, off-centre
      box that outgrew the photo on 320px screens) */
-  [style*="padding:0 88px 74px 42.5px"]{padding:0 20px 28px!important}
-  [style*="padding:0 88px 74px 42.5px"] > [style*="width:666px"]{padding:22px!important}
-  [style*="padding:0 88px 74px 42.5px"] h1{font-size:30px!important}
-  [style*="padding:0 88px 74px 42.5px"] p{font-size:16px!important;margin-top:16px!important}
+  [style*="padding:0 52px 52px 52px"]{padding:0 20px 28px!important}
+  [style*="padding:0 52px 52px 52px"] > [style*="width:658px"]{padding:22px!important}
+  [style*="padding:0 52px 52px 52px"] h1{font-size:30px!important}
+  [style*="padding:0 52px 52px 52px"] p{font-size:16px!important;margin-top:16px!important}
   /* About, "Across the lifespan": label and percentage share a line, the brush bar runs underneath */
   [style*="max-content minmax(200px,1fr) max-content"]{grid-template-columns:minmax(0,1fr) max-content!important;grid-auto-flow:row dense;row-gap:12px!important}
   [style*="max-content minmax(200px,1fr) max-content"] > [style*="height:34px"]{grid-column:1/-1}
