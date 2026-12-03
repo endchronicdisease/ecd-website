@@ -23,6 +23,7 @@
 ["Team","Person","Tara Demmon, Head of Operations","operations,production,denver broncos,healthcare software","Head of Operations, with 19 years in operations, multimedia production, and financial services.","team"],
 ["Team","Board","Justin Mares, Board Member","kettle and fire,truemed,dtc,entrepreneur","Serial entrepreneur and investor; co-founder of Kettle & Fire, Perfect Keto, and TrueMed.","team"],
 ["Team","Board","Nicolas Jammet, Board Member","sweetgreen,food,restaurants,nutrition","Co-Founder & Co-CEO of Sweetgreen, a destination for simple, seasonal, healthy food.","team"],
+["Team","Board","Genevieve Jurvetson, Board Member","jurvetson foundation,philanthropy,mental health,psychedelic science,fetcher","Philanthropic leader who leads giving for The Jurvetson Foundation, advancing breakthroughs in mental health.","team"],
 ["Team","Advisor","Dr. Mark Hyman, Family medicine","functional medicine,cleveland clinic,function health,nutrition","Practicing family physician, founder of The UltraWellness Center and Function Health.","team"],
 ["Team","Advisor","Dr. Ty Beal, Nutrition science","gain,global nutrition,food systems,micronutrients,epidemiology","Global nutrition scientist at the Global Alliance for Improved Nutrition.","team"],
 ["Team","Advisor","Dr. Chris Palmer, Metabolic health","harvard,mclean,psychiatry,ketogenic,mental health","Harvard psychiatrist working at the interface of metabolism and mental health.","team"],
