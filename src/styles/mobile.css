@@ -9,8 +9,6 @@
 /* The page ground is white so the white sections read edge to edge at any window width;
    the sections themselves keep their 1352px axis. */
 body{background:#ffffff!important}
-/* About: the disease ribbons bleed to both viewport edges (inline margins use 50vw). */
-.ecd-ribbons{margin-left:calc(50% - var(--ecd-vw) / 2)!important;margin-right:calc(50% - var(--ecd-vw) / 2)!important}
 /* Home: the painted mission-quote band bleeds edge to edge (selected as a body child: once home.js sets the
    background the style attribute is re-serialised with spaces, so [style*=...] would stop matching); its content keeps the 1352px axis (80px gutters, 40px in the compact tier). */
 :is(body, main) > [data-bg$="paint-greenblue.webp"]{max-width:none!important;padding-left:max(80px,calc(50% - 596px))!important;padding-right:max(80px,calc(50% - 596px))!important}
@@ -29,7 +27,7 @@ body{background:#ffffff!important}
    tighter gutters and nav); 900px and below tablet layouts with the hamburger; 600px single column. */
 
 /* Pause controls for content that moves on its own (WCAG 2.2.2 Pause, Stop, Hide): the home hero
-   slideshow, the press logo ticker and the About ribbons each get one. data-paused drives the icon. */
+   slideshow and the press logo ticker each get one. data-paused drives the icon. */
 .ecd-pause{flex:none;display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;padding:0;border:0;border-radius:50%;background:none;color:#757575;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 .ecd-pause[hidden]{display:none}
 .ecd-pause svg{display:block;width:12px;height:12px;fill:currentColor}
@@ -63,9 +61,6 @@ body{background:#ffffff!important}
 .ecd-tape-wrap::before{left:0;background:linear-gradient(90deg,#ffffff 0%,rgba(255,255,255,0) 100%)}
 .ecd-tape-wrap::after{right:0;background:linear-gradient(270deg,#ffffff 0%,rgba(255,255,255,0) 100%)}
 
-/* About: the full-bleed ribbon arcs extend past the viewport at most widths; never let them cause a scrollbar */
-.ecd-ribbons{overflow:hidden}
-
 /* About: the younger-adults chart's per-year hover boxes carry opacity:.001 inline, which outranks the
    generated :hover rule unless it is important */
 [class^="ecd-hv-about-"]:hover{opacity:1!important}
@@ -73,7 +68,7 @@ body{background:#ffffff!important}
 /* Respect "reduce motion": freeze the hero slideshow, its dots and the logo ticker */
 @media (prefers-reduced-motion:reduce){
   /* Everything that moves across the screen stops. The homepage hero only cross-fades (no spatial
-     motion), so it keeps rotating; the About ribbons and the logo marquee are handled in their scripts. */
+     motion), so it keeps rotating; the logo marquee is handled in its script. */
   [style*="animation-name:"]:not(#ecdMontage *),[style*="animation:"]:not(#ecdMontage *){animation-play-state:paused!important}
   /* Logo strip: no marquee, but the row can be swiped */
   .ecd-tape-wrap{overflow-x:auto!important;-webkit-overflow-scrolling:touch;-webkit-mask-image:none!important;mask-image:none!important}
@@ -222,8 +217,6 @@ body{background:#ffffff!important}
   [style*="padding:40px 80px 40px 0"]{padding:24px 0 40px!important}
   [style*="padding:40px 80px 40px 0"] > [style*="height:100%"]{height:300px!important}
 
-  /* About: ribbon arcs are wider than the phone, so show them at a readable size and crop */
-  .ecd-ribbons svg{width:820px!important;height:auto!important;margin-left:calc(50% - 410px)}
 
   /* Homepage mission quote card */
   [style*="padding:78px 78px 44px"]{padding:36px 24px 36px!important}
