@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import rawBody from '../../raw/insights-epa-paraquat-roundtable.body.html?raw';
+import style from '../../raw/news.style.css?raw';
+const SITE = 'https://www.endchronicdisease.org';
+const ld = { '@context': 'https://schema.org', '@type': 'Article',
+  headline: 'Paraquat and chronic disease: turning discussion into action',
+  description: 'End Chronic Disease joined an EPA roundtable on paraquat in Washington, D.C. Why the herbicide deserves attention, and two things EPA could do in the next 60 days.',
+  datePublished: '2026-12-03', dateModified: '2026-12-03',
+  author: { '@type': 'Organization', name: 'End Chronic Disease', url: SITE + '/' },
+  publisher: { '@type': 'Organization', name: 'End Chronic Disease', url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/assets/logo-full-green.png' } },
+  mainEntityOfPage: SITE + '/insights/epa-paraquat-roundtable/',
+  image: SITE + '/assets/photos/news/explainer-epa-paraquat-sprayer.webp',
+  about: ['paraquat', 'Parkinson\u2019s disease', 'pesticides', 'EPA'] };
+const body = '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>\n' + rawBody;
+---
+<Base title='Paraquat and chronic disease: turning discussion into action | End Chronic Disease' shareTitle='Paraquat and chronic disease: turning discussion into action' description='End Chronic Disease joined an EPA roundtable on paraquat in Washington, D.C. Why the herbicide deserves attention, and two things EPA could do in the next 60 days.' css={[style]}>
+  <Fragment set:html={body} />
+</Base>

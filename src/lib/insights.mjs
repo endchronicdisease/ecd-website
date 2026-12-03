@@ -1,6 +1,10 @@
 // Insights written by End Chronic Disease: research explainers (kind: Explainer) and spotlights (default). Newest first.
 // To add one: create the page under src/pages/insights/, its body under src/raw/, then add an entry here.
 export const INSIGHTS = [
+  { title: 'Paraquat and chronic disease: turning discussion into action',
+    url: '/insights/epa-paraquat-roundtable/', image: '/assets/photos/news/explainer-epa-paraquat-sprayer.webp',
+    date: '2026-12-03', month: 'Dec 2026', topics: ['Environmental exposures', 'Neurodegenerative disease', 'Policy'],
+    blurb: 'End Chronic Disease joined an EPA roundtable on paraquat in Washington, D.C. Why the herbicide deserves attention, and two things EPA could do in the next 60 days.' },
   { title: 'Americans are trying to eat healthier. The data tells a more complicated story.',
     kind: 'Explainer', url: '/insights/food-and-health-survey-2026/', image: '/assets/photos/news/explainer-food-health-survey-kitchen.webp',
     date: '2026-10-21', month: 'Oct 2026', topics: ['Nutrition', 'Access to care', 'Policy'],
@@ -62,7 +66,7 @@ export const INSIGHTS = [
     date: '2026-07-02', month: 'Jul 2026', topics: ['Recess', 'Physical activity', 'Policy'],
     blurb: 'Only 10 states require a minimum amount of daily recess for elementary students. New pediatric guidance says it should be protected and never withheld.' },
   { title: 'Journalism spotlight: \u201cThe number of people with Parkinson\u2019s is exploding. Are chemicals to blame?\u201d',
-    url: '/insights/parkinsons-chemical-exposure-journalism/', image: '/assets/photos/news/6a8282459d6c4574bf484d8e-vecteezy-a-man-stands-in-a-green-field-with-trees-as-he-uses-a-83986436.webp',
+    url: '/insights/parkinsons-chemical-exposure-journalism/', image: '/assets/photos/news/explainer-parkinsons-backpack-sprayer.webp',
     date: '2026-07-02', month: 'Jul 2026', topics: ['Environmental exposures', 'Neurodegenerative disease'],
     blurb: 'Student reporters at the University of Florida, published by WUFT and the Tampa Bay Times, examine the evidence linking pesticides and industrial chemicals to Parkinson\u2019s disease.' },
   { title: 'Mike Mooney joins Fox & Friends to discuss his Parkinson\u2019s battle',
