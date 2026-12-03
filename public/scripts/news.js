@@ -161,7 +161,7 @@
       var emptyMsg = terms.length ? 'No stories match your search. Try another term or clear your filters.' : 'Nothing matches those filters yet';
       elEmpty.innerHTML = filtered.length === 0 ?
         '<div style="padding:70px 0;text-align:center">\n' +
-        '<div style="font:400 30px/1.2 \'Coming Soon\',cursive;color:#848484">' + esc(emptyMsg) + '</div>\n' +
+        '<div style="font:italic 400 32px/1.2 \'Chronicle Display\',\'Newsreader\',Georgia,serif;color:#848484">' + esc(emptyMsg) + '</div>\n' +
         '<button type="button" data-action="reset" style="margin:20px 0 0;background:none;border:none;cursor:pointer;padding:0;font:600 13px/1 \'Graphik\',\'Hanken Grotesk\',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6FA4E2">Clear all filters</button>\n' +
         '</div>' : '';
 
