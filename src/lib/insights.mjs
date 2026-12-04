@@ -3,6 +3,7 @@
 export const INSIGHTS = [
   { title: 'Paraquat and chronic disease: turning discussion into action',
     url: '/insights/epa-paraquat-roundtable/', image: '/assets/photos/news/explainer-epa-paraquat-sprayer.webp',
+    share: '/assets/photos/news/epa-paraquat-kara-jones-quote-share.webp', shareAlt: 'A statement from Kara Jones, Head of Partnerships at End Chronic Disease, under the letterhead of the EPA news release on its paraquat roundtable',
     date: '2026-12-03', month: 'Dec 2026', topics: ['Environmental exposures', 'Neurodegenerative disease', 'Policy'],
     blurb: 'End Chronic Disease joined an EPA roundtable on paraquat in Washington, D.C. Why the herbicide deserves attention, and two things EPA could do in the next 60 days.' },
   { title: 'Why recess matters: the importance of unstructured play and how to fight for it',
