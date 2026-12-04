@@ -1,6 +1,10 @@
 // Insights written by End Chronic Disease: research explainers (kind: Explainer) and spotlights (default). Newest first.
 // To add one: create the page under src/pages/insights/, its body under src/raw/, then add an entry here.
 export const INSIGHTS = [
+  { title: 'Why recess matters: the importance of unstructured play and how to fight for it',
+    url: '/insights/why-recess-matters/', image: '/assets/photos/news/explainer-recess-playground-climbing.webp',
+    date: '2026-12-03', month: 'Dec 2026', topics: ['Recess', 'Physical activity', 'Policy'],
+    blurb: 'A broad body of evidence shows that recess supports children\u2019s social, emotional, cognitive and physical health. Cathy Ramstetter, PhD, on what quality recess requires and why it should never be withheld.' },
   { title: 'Making the healthy choice the easy choice: two important steps for America\u2019s food policy',
     url: '/insights/upf-definition-school-meal-standards/', image: '/assets/photos/news/explainer-upf-school-produce-table.webp',
     date: '2026-12-03', month: 'Dec 2026', topics: ['Nutrition', 'School food', 'Policy'],
