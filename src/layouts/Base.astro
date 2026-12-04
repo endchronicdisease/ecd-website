@@ -40,13 +40,13 @@ const noindex = !/endchronicdisease\.org/.test(siteUrl);
 // Share images must resolve on the address the page is actually served from: until the
 // custom domain is attached, Astro.site (the future domain) still points at the old site.
 // The version query makes messaging apps and social networks refetch after a change.
-const siteImage = new URL('/assets/og-image.jpg?v=2', siteUrl || Astro.site);
+const siteImage = new URL('/assets/og-image.jpg?v=3', siteUrl || Astro.site);
 // An Insights post shares its own image (see src/lib/share.mjs); every other page shares the site image.
 const art = await shareFor(Astro.url.pathname);
 const shareImage = art ? new URL(art.path + '?v=' + art.v, siteUrl || Astro.site) : siteImage;
 const shareW = art ? art.width : 1200;
 const shareH = art ? art.height : 630;
-const shareAlt = art ? art.alt : 'Children drawing with chalk on a painted mural wall';
+const shareAlt = art ? art.alt : 'Hands of several generations pressing soil around a young strawberry plant';
 ---
 <!doctype html>
 <html lang="en">
