@@ -1,6 +1,10 @@
 // Insights written by End Chronic Disease: research explainers (kind: Explainer) and spotlights (default). Newest first.
 // To add one: create the page under src/pages/insights/, its body under src/raw/, then add an entry here.
 export const INSIGHTS = [
+  { title: 'Paraquat and chronic disease: turning discussion into action',
+    url: '/insights/epa-paraquat-roundtable/', image: '/assets/photos/news/explainer-epa-paraquat-sprayer.webp',
+    date: '2026-12-03', month: 'Dec 2026', topics: ['Environmental exposures', 'Neurodegenerative disease', 'Policy'],
+    blurb: 'End Chronic Disease joined an EPA roundtable on paraquat in Washington, D.C. Why the herbicide deserves attention, and two things EPA could do in the next 60 days.' },
   { title: 'Why recess matters: the importance of unstructured play and how to fight for it',
     url: '/insights/why-recess-matters/', image: '/assets/photos/news/explainer-recess-playground-climbing.webp',
     date: '2026-12-03', month: 'Dec 2026', topics: ['Recess', 'Physical activity', 'Policy'],
@@ -9,10 +13,6 @@ export const INSIGHTS = [
     url: '/insights/upf-definition-school-meal-standards/', image: '/assets/photos/news/explainer-upf-school-produce-table.webp',
     date: '2026-12-03', month: 'Dec 2026', topics: ['Nutrition', 'School food', 'Policy'],
     blurb: 'HHS and USDA have proposed a federal definition of ultra-processed foods and updated nutrition standards for school meals. What the two proposals would do, and why they matter for prevention.' },
-  { title: 'Paraquat and chronic disease: turning discussion into action',
-    url: '/insights/epa-paraquat-roundtable/', image: '/assets/photos/news/explainer-epa-paraquat-sprayer.webp',
-    date: '2026-12-03', month: 'Dec 2026', topics: ['Environmental exposures', 'Neurodegenerative disease', 'Policy'],
-    blurb: 'End Chronic Disease joined an EPA roundtable on paraquat in Washington, D.C. Why the herbicide deserves attention, and two things EPA could do in the next 60 days.' },
   { title: 'Americans are trying to eat healthier. The data tells a more complicated story.',
     kind: 'Explainer', url: '/insights/food-and-health-survey-2026/', image: '/assets/photos/news/explainer-food-health-survey-kitchen.webp',
     date: '2026-10-21', month: 'Oct 2026', topics: ['Nutrition', 'Access to care', 'Policy'],

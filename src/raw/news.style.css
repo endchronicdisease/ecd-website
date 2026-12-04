@@ -31,3 +31,5 @@ a:hover{color:#3a5f8f}
 .ecd-sr-none{margin:0;font:400 19px/1.7 'Chronicle Display','Newsreader',Georgia,serif;color:#757575}
 .ecd-sr-ex{display:block;margin:6px 0 0;font:400 16.5px/1.62 'Chronicle Display','Newsreader',Georgia,serif;color:#757575}
 #ecdSearchBtn:focus-visible,#ecdSearchClose:focus-visible,#ecdSearchInput:focus-visible{outline:2px solid #3A5F8F;outline-offset:3px}
+
+@media (max-width:700px){.ecd-quote-in{padding:22px 20px 20px!important}.ecd-quote-in blockquote{padding-left:16px!important;border-left-width:3px!important}.ecd-quote-in blockquote p{font-size:18.5px!important;line-height:1.55!important}}
