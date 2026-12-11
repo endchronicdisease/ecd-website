@@ -1,6 +1,10 @@
 // Insights written by End Chronic Disease: research explainers (kind: Explainer) and spotlights (default). Newest first.
 // To add one: create the page under src/pages/insights/, its body under src/raw/, then add an entry here.
 export const INSIGHTS = [
+  { title: 'School meal standards are open for public comment through January 4',
+    url: '/insights/school-meal-standards-public-comment/', image: '/assets/photos/news/explainer-school-meals-comment-salad-bar.webp',
+    date: '2026-12-10', month: 'Dec 2026', topics: ['Nutrition', 'School food', 'Policy'],
+    blurb: 'USDA is taking public comments through January 4, 2027, on stronger nutrition standards for school meals. What the proposed rule would change and how to submit a comment of your own.' },
   { title: 'Paraquat and chronic disease: turning discussion into action',
     url: '/insights/epa-paraquat-roundtable/', image: '/assets/photos/news/explainer-epa-paraquat-sprayer.webp',
     share: '/assets/photos/news/epa-paraquat-kara-jones-quote-share.webp', shareAlt: 'A statement from Kara Jones, Head of Partnerships at End Chronic Disease, under the letterhead of the EPA news release on its paraquat roundtable',

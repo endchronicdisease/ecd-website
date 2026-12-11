@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import rawBody from '../../raw/insights-school-meals-comment.body.html?raw';
+import style from '../../raw/news.style.css?raw';
+const SITE = 'https://www.endchronicdisease.org';
+const ld = { '@context': 'https://schema.org', '@type': 'Article',
+  headline: 'School meal standards are open for public comment through January 4',
+  description: 'USDA is taking public comments through January 4, 2027, on stronger nutrition standards for school meals. What the proposed rule would change and how to submit a comment of your own.',
+  datePublished: '2026-12-10', dateModified: '2026-12-10',
+  author: { '@type': 'Organization', name: 'End Chronic Disease', url: SITE + '/' },
+  publisher: { '@type': 'Organization', name: 'End Chronic Disease', url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/assets/logo-full-green.png' } },
+  mainEntityOfPage: SITE + '/insights/school-meal-standards-public-comment/',
+  image: SITE + '/assets/photos/news/explainer-school-meals-comment-salad-bar.webp',
+  about: ['school meals', 'nutrition standards', 'public comment', 'food policy'] };
+const body = '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>\n' + rawBody;
+---
+<Base title='School meal standards are open for public comment through January 4 | End Chronic Disease' shareTitle='School meal standards are open for public comment through January 4' description='USDA is taking public comments through January 4, 2027, on stronger nutrition standards for school meals. What the proposed rule would change and how to submit a comment of your own.' css={[style]}>
+  <Fragment set:html={body} />
+</Base>
