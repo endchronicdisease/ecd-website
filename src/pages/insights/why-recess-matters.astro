@@ -5,7 +5,7 @@ import style from '../../raw/news.style.css?raw';
 const SITE = 'https://www.endchronicdisease.org';
 const ld = { '@context': 'https://schema.org', '@type': 'Article',
   headline: 'Why recess matters: the importance of unstructured play and how to fight for it',
-  description: 'A broad body of evidence shows that recess supports children\u2019s social, emotional, cognitive and physical health. Cathy Ramstetter, PhD, on what quality recess requires and why it should never be withheld.',
+  description: 'A broad body of evidence shows that recess supports children\u2019s social, emotional, cognitive, and physical health. Cathy Ramstetter, PhD, on what quality recess requires and why it should never be withheld.',
   datePublished: '2026-12-03', dateModified: '2026-12-03',
   author: { '@type': 'Person', name: 'Cathy Ramstetter, PhD', jobTitle: 'Children\u2019s Health and Recess Advisor', affiliation: { '@type': 'Organization', name: 'End Chronic Disease', url: SITE + '/' } },
   publisher: { '@type': 'Organization', name: 'End Chronic Disease', url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/assets/logo-full-green.png' } },
@@ -14,6 +14,6 @@ const ld = { '@context': 'https://schema.org', '@type': 'Article',
   about: ['recess', 'unstructured play', 'school health', 'children\u2019s health'] };
 const body = '<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>\n' + rawBody;
 ---
-<Base title='Why recess matters: the importance of unstructured play and how to fight for it | End Chronic Disease' shareTitle='Why recess matters: the importance of unstructured play and how to fight for it' description='A broad body of evidence shows that recess supports children’s social, emotional, cognitive and physical health. Cathy Ramstetter, PhD, on what quality recess requires and why it should never be withheld.' css={[style]}>
+<Base title='Why recess matters: the importance of unstructured play and how to fight for it | End Chronic Disease' shareTitle='Why recess matters: the importance of unstructured play and how to fight for it' description='A broad body of evidence shows that recess supports children’s social, emotional, cognitive, and physical health. Cathy Ramstetter, PhD, on what quality recess requires and why it should never be withheld.' css={[style]}>
   <Fragment set:html={body} />
 </Base>
