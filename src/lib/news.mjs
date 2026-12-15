@@ -1,10 +1,14 @@
 // Shared build-time loader for the News data file, used by the News page,
 // the RSS feed and the structured data.
 import fs from 'node:fs';
+import path from 'node:path';
 import vm from 'node:vm';
+// Read from the project's public folder by its path on disk. (A path relative to this file stops
+// working once the build bundles this module somewhere else, as Astro 7 does.)
+const publicFile = (name) => path.join(process.cwd(), 'public', 'scripts', name);
 const MONTHS = {Jan:'01',Feb:'02',Mar:'03',Apr:'04',May:'05',Jun:'06',Jul:'07',Aug:'08',Sep:'09',Oct:'10',Nov:'11',Dec:'12'};
 export function loadNews() {
-  const src = fs.readFileSync(new URL('../../public/scripts/news-data.js', import.meta.url), 'utf8');
+  const src = fs.readFileSync(publicFile('news-data.js'), 'utf8');
   const sandbox = { window: {} };
   vm.runInNewContext(src, sandbox);
   return sandbox.window.ECD_NEWS;
@@ -16,7 +20,7 @@ export function loadNews() {
 // needs something the stubs lack, this returns null and the page falls back to drawing them on load.
 export function prerenderNewsControls() {
   try {
-    const src = fs.readFileSync(new URL('../../public/scripts/news.js', import.meta.url), 'utf8');
+    const src = fs.readFileSync(publicFile('news.js'), 'utf8');
     const els = {};
     const stub = (id) => els[id] || (els[id] = { id, innerHTML: '', textContent: '', value: '', addEventListener() {}, getAttribute() { return null; }, hasAttribute() { return false; } });
     const document = { readyState: 'complete', getElementById: stub, addEventListener() {} };
